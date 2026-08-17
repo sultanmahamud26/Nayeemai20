@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NayeemAi Agent</string>
+    <string name="accessibility_service_description">NayeemAi Agent একটি AI-চালিত সহকারী যা আপনার কণ্ঠ বা লেখা নির্দেশ অনুযায়ী অন্যান্য অ্যাপের UI-তে কাজ করতে সাহায্য করে (অ্যাপ খোলা, বাটনে ক্লিক করা, টেক্সট টাইপ করা ইত্যাদি)। এটি শুধুমাত্র আপনার নিজের নির্দেশে কাজ করে।</string>
+</resources>
